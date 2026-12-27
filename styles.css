@@ -61,7 +61,8 @@ h3 { font-size: 15px; font-weight: 400; text-transform: uppercase; line-height: 
 .timeline { padding: 0 16px; }
 .timeline > li { position: relative; padding: 0 0 32px 58px; }
 .timeline > li:not(:last-child)::before { content: ""; position: absolute; left: 22px; top: 46px; bottom: 0; width: 1px; background: var(--line); }
-.timeline i { position: absolute; left: 0; top: 0; width: 46px; height: 46px; border-radius: 9px; background: var(--c); color: var(--bg); font-style: normal; font-weight: 600; font-size: 20px; line-height: 46px; text-align: center; }
+.timeline img { position: absolute; left: 0; top: 0; border-radius: 9px; border: 1px solid var(--line); }
+.tag img { border-radius: 3px; vertical-align: -2px; margin-right: 6px; }
 .line { display: flex; align-items: center; gap: 24px; color: var(--muted); font-size: 14px; }
 .line::before { content: ""; order: 1; flex: 1; border-top: 1px dashed var(--line); }
 .line time { order: 2; white-space: nowrap; }
